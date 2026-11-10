@@ -47,7 +47,7 @@ Then enable **Start with Windows** in the tray menu. The autostart entry always 
 
 ### Usage
 
-- The widget shows up as soon as Spotify has played something.
+- The widget shows up as soon as Spotify has played something. After Windows starts, it can take about 30 seconds before it appears for the first time.
 - Tray icon (on Windows 11 possibly behind the **^** arrow): *Start with Windows*, *Debug overlay* (outlines the detected icons and the widget position), *Exit*.
 - Right-click the widget: *Exit*.
 
@@ -110,7 +110,7 @@ Danach im Tray-Menü **Start with Windows** einschalten. Der Autostart zeigt imm
 
 ### Bedienung
 
-- Das Widget erscheint, sobald Spotify einmal etwas abgespielt hat.
+- Das Widget erscheint, sobald Spotify einmal etwas abgespielt hat. Nach dem Windows-Start kann es etwa 30 Sekunden dauern, bis es zum ersten Mal zu sehen ist.
 - Tray-Icon (bei Windows 11 eventuell hinter dem Pfeil **^**): *Start with Windows*, *Debug overlay* (zeigt die erkannten Icons und die Widget-Position als Rahmen), *Exit*.
 - Rechtsklick aufs Widget: *Exit*.
 
